@@ -1,7 +1,7 @@
 |SR.NO| CONSTRAINTS|
 |-----|-------------|
 |1| 3 mm , 4 mm ,5 mm DRILL BIT SIZE|
-|2| IT COST 40000|
+|2| IT COST 4000|
 |3|THE DIMENSIONS 40cmx40cmx40cm{approx}|
 |4|WEIGHS less then 10kg|
 |5|WORKS FOR max 3 hrs |
