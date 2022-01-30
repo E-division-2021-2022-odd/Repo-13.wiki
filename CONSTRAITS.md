@@ -6,4 +6,4 @@
 |4|WEIGHS less then 10kg|
 |5|WORKS FOR max 3 hrs |
 |6|for each bits we ant 3 cabinets |
-|7|portable|
+|7|it has a capacity of 10 bits|
