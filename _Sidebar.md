@@ -1,9 +1,6 @@
 # 2.PERTINENT INFORMATION
 
 
-## 521: BHAGYASHREE V YELAMALI
-
-
 
 |SR.NO| PROJECT |  FUNCTION / WORKING |  COMPONENTS / PARTS USED  |  MECHANISMS / PRINCIPLE |  LINK / SITE  |
 |------|--------|----------------------|---------------------------|-----------------------|----------------|
