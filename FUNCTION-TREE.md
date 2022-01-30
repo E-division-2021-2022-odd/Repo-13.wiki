@@ -1,2 +1,3 @@
-https://mail.google.com/mail/u/0?ui=2&ik=9b63d5c223&attid=0.1&permmsgid=msg-a:r-2984461118494103011&th=17eaa1d905ee79cf&view=fimg&fur=ip&sz=s0-l75-ft&attbid=ANGjdJ9XFS5Wp9TpjOCSffzB2uXaQZtkG06NNzg8LTrCTloXJ7R42oegvokyC72ecz5QNIw1b-MzsIhb97CW_xEUjWNzmo1Qj42XapZLAyF3HA49tz5ThuWI1thf48E&disp=emb&realattid=ii_kz109bz10https://mail.google.com/mail/u/0?ui=2&ik=9b63d5c223&attid=0.1&permmsgid=msg-a:r-2984461118494103011&th=17eaa1d905ee79cf&view=fimg&fur=ip&sz=s0-l75-ft&attbid=ANGjdJ9XFS5Wp9TpjOCSffzB2uXaQZtkG06NNzg8LTrCTloXJ7R42oegvokyC72ecz5QNIw1b-MzsIhb97CW_xEUjWNzmo1Qj42XapZLAyF3HA49tz5ThuWI1thf48E&disp=emb&realattid=ii_kz109bz10
-[fuction tree.docx](https://github.com/E-division-2021-2022-odd/Repo-13/files/7965790/fuction.tree.docx)![image 1]([fuction tree.docx](https://github.com/E-division-2021-2022-odd/Repo-13/files/7965790/fuction.tree.docx))
+### function tree
+
+![mehatab](https://user-images.githubusercontent.com/97266640/151697824-633baafd-50c5-44ff-8056-7def2757a527.png)
