@@ -1,4 +1,4 @@
-4.1 estabishling functions
+### 4.1 estabishling functions
  
 |sr.n|functions|
 |----|---------|
@@ -11,3 +11,9 @@
 |7|it should be voice command |
 |8|it should have a display |
 |9|it contain some security |
+
+
+### 4.2 FUNCTION TREE
+
+
+![mehatab](https://user-images.githubusercontent.com/97266640/151697824-633baafd-50c5-44ff-8056-7def2757a527.png)
