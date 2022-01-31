@@ -36,6 +36,11 @@
 ## Design 1
 ![design 1 exploration work](https://user-images.githubusercontent.com/97266640/151704057-6e94b2bb-9fce-4f1a-ba76-18ea9646b1e3.png)
 
+### design 2
+
+![exploration work design 3](https://user-images.githubusercontent.com/97266640/151704344-21fd040d-b2ba-4588-a15d-21b4cafb16ac.png)
+
+
 
 
 
