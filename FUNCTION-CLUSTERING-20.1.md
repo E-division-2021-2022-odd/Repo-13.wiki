@@ -1,5 +1,7 @@
 ### function clustering
 
+![function clusterinhg](https://user-images.githubusercontent.com/97266640/151758681-f4c642a7-1d45-47d5-818b-e9db3091c971.png)
+
 
 
 ### PUGH CHART
