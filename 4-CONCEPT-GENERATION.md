@@ -40,7 +40,9 @@
 
 ![exploration work design 3](https://user-images.githubusercontent.com/97266640/151704344-21fd040d-b2ba-4588-a15d-21b4cafb16ac.png)
 
+### design 3
 
+![exploration work design 4](https://user-images.githubusercontent.com/97266640/151704570-cbbb2dd7-8c2e-4603-ad2a-3ecdbc939b0f.png)
 
 
 
