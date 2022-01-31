@@ -1,3 +1,7 @@
+### function clustering
+
+
+
 ### PUGH CHART
 
 ![weights assign](https://user-images.githubusercontent.com/97266640/151745864-25815d5e-9e40-4d2d-8b3e-a569f9ec7161.png)
