@@ -1,3 +1,0 @@
-### pugh chart
-
-
