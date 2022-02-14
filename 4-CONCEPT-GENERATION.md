@@ -44,6 +44,9 @@
 
 ![exploration work design 4](https://user-images.githubusercontent.com/97266640/151704570-cbbb2dd7-8c2e-4603-ad2a-3ecdbc939b0f.png)
 
+### design 4
+  
+![Function tree  png](https://user-images.githubusercontent.com/97378237/153885708-bce12fc0-f67b-4b51-9f1b-d61274a0f11d.jpg)
 
 
 
