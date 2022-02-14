@@ -15,8 +15,8 @@
 
 ### 4.2 FUNCTION TREE
 
+![Function tree GITHUB](https://user-images.githubusercontent.com/97378237/153884502-7f0b591a-12ab-4e7c-a996-d67828f9a57f.png)
 
-![mehatab](https://user-images.githubusercontent.com/97266640/151697824-633baafd-50c5-44ff-8056-7def2757a527.png)
 
 
 
