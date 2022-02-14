@@ -46,7 +46,7 @@
 
 ### design 4
   
-![Function tree  png](https://user-images.githubusercontent.com/97378237/153885708-bce12fc0-f67b-4b51-9f1b-d61274a0f11d.jpg)
+![ function tree  png](https://user-images.githubusercontent.com/97378237/153885708-bce12fc0-f67b-4b51-9f1b-d61274a0f11d.jpg)
 
 
 
