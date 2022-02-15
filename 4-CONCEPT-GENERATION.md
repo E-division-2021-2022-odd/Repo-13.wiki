@@ -34,7 +34,7 @@
 
 ### 4.4 GENERATED CONCEPTS
 ## Design 1
-![design 1 exploration work](https://user-images.githubusercontent.com/97266640/151704057-6e94b2bb-9fce-4f1a-ba76-18ea9646b1e3.png)
+![ fun!ction tree  png](https://user-images.githubusercontent.com/97378237/153885708-bce12fc0-f67b-4b51-9f1b-d61274a0f11d.jpg)
 
 ### design 2
 
@@ -46,7 +46,9 @@
 
 ### design 4
   
-![ function tree  png](https://user-images.githubusercontent.com/97378237/153885708-bce12fc0-f67b-4b51-9f1b-d61274a0f11d.jpg)
+
+![des!ign 1 exploration work](https://user-images.githubusercontent.com/97266640/151704057-6e94b2bb-9fce-4f1a-ba76-18ea9646b1e3.png)
+
 
 
 
