@@ -15,7 +15,7 @@
 
 ### 4.2 FUNCTION TREE
 
-![adi](https://user-images.githubusercontent.com/97378237/154000197-be9b80a7-55f2-4644-bdde-220eb11cd8f6.png)
+![SCC](https://user-images.githubusercontent.com/97378237/154003781-51c4a16f-3fb8-4f38-b64d-3481bdab1afa.png)
 
 
 
