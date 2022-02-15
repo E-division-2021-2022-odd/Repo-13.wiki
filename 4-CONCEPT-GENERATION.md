@@ -31,7 +31,7 @@
 |4|indication|sound![vib 1](https://user-images.githubusercontent.com/97266640/151715819-ced6f674-cd53-48a8-9d89-45134a60850e.jpg)|L E D![vib 2](https://user-images.githubusercontent.com/97266640/151715826-7a39ea29-d87c-4324-a1bb-025640731872.jpg)|Beep ![vib 4](https://user-images.githubusercontent.com/97266640/151715830-50364f33-f3bd-467e-9695-c663d15b5520.jpg)|vibration ![vib2222](https://user-images.githubusercontent.com/97266640/151715864-99ff864c-c6f7-460b-9ce8-512064367f92.jpg)|
 |5|security|![pad lock 1](https://user-images.githubusercontent.com/97266640/151716415-5fd4b287-5b96-4a93-83e8-a59c2fb3bc00.jpg)|![oem lock](https://user-images.githubusercontent.com/97266640/151716422-30343022-b167-445a-b986-ccf360071b75.jpg)|![biometrics](https://user-images.githubusercontent.com/97266640/151716433-b275e514-fcbd-4d6d-b9dd-d5ef144a7512.jp
 
-### 4.4 GENERATED COCEPTS 
+### 4.4 GENERATED CONCEPTS
 ## Design 1
 ![design 1 exploration work](https://user-images.githubusercontent.com/97266640/151704057-6e94b2bb-9fce-4f1a-ba76-18ea9646b1e3.png)
 
