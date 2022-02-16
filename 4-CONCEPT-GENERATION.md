@@ -1,15 +1,13 @@
 ### 4.1 estabishling functions
  
-|sr.n|functions|
+|sr.no |functions|
 |----|---------|
-|1|to dispense drill bit|
-|2|to suggest us correct drill bit|
-|3|collecting each type of drill bits in different places|
-
-|6|it should detect the user|
-
-|8|it should have a display |
-|9|it contain some security |
+|1|to dispense a bit at a time Bits|
+|2|to choose appropriate bits |
+|3|collecting each type of bits in different places|
+|4|it should detect the user|
+|5|it should have a display |
+|6|it must  contain some security |
 
 
 ### 4.2 FUNCTION TREE
