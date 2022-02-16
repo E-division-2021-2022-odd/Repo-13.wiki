@@ -5,10 +5,9 @@
 |1|to dispense drill bit|
 |2|to suggest us correct drill bit|
 |3|collecting each type of drill bits in different places|
-|4|it should be quick |
-|5|it should be user friendly|
+
 |6|it should detect the user|
-|7|it should be voice command |
+
 |8|it should have a display |
 |9|it contain some security |
 
